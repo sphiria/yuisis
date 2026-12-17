@@ -1,11 +1,10 @@
 --- a/composer.json
 +++ b/composer.json
-@@ -96,7 +96,7 @@
- 		"ext-simplexml": "*",
- 		"giorgiosironi/eris": "^0.14.0",
- 		"hamcrest/hamcrest-php": "^2.0",
--		"mediawiki/mediawiki-codesniffer": "51.0.1",
-+		"mediawiki/mediawiki-codesniffer": "51.0.2",
- 		"mediawiki/mediawiki-phan-config": "0.20.0",
- 		"mediawiki/minus-x": "2.0.1",
- 		"nikic/php-parser": "^5.5.0",
+@@ -36 +36 @@
+-		"guzzlehttp/guzzle": "7.17.0",
++		"guzzlehttp/guzzle": "7.19.1",
+@@ -49,2 +49,2 @@
+-		"symfony/mailer": "7.4.24",
+-		"symfony/mime": "7.4.24",
++		"symfony/mailer": "7.4.27",
++		"symfony/mime": "7.4.27",

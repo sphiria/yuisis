@@ -72,9 +72,9 @@ FROM php-runtime AS mediawiki-source
 
 ARG COMPOSER_VERSION=2.10.3
 ARG COMPOSER_SHA256=7a2d379d5b8ffdaa028580ef26494c36d2feef4b178d3dd1473a4dbc5e17c8d6
-ARG MEDIAWIKI_MAJOR_VERSION=1.46
-ARG MEDIAWIKI_VERSION=1.46.3
-ARG MEDIAWIKI_SHA256=c74987cc2da7c88c3644c106a264cc558c3026f2f9ad632a3465925afb3a1395
+ARG MEDIAWIKI_MAJOR_VERSION=1.47
+ARG MEDIAWIKI_VERSION=1.47.1
+ARG MEDIAWIKI_SHA256=70c5d1f877da8da38d7726e120918a8acef7cbb96cd3c314cc9ff5e98eb5ea6e
 ENV COMPOSER_ROOT_VERSION=${MEDIAWIKI_VERSION}
 WORKDIR /var/www/html
 
@@ -123,11 +123,11 @@ RUN patch -p1 < /tmp/multipurge-cloudflare-prefix.patch && rm /tmp/multipurge-cl
 
 FROM php-runtime AS runtime
 
-ENV MEDIAWIKI_MAJOR_VERSION=1.46
-ENV MEDIAWIKI_VERSION=1.46.3
+ENV MEDIAWIKI_MAJOR_VERSION=1.47
+ENV MEDIAWIKI_VERSION=1.47.1
 ENV COMPOSER_ROOT_VERSION=${MEDIAWIKI_VERSION}
 LABEL Maintainer="lis <hello@lis.sh>"
-LABEL Description="Lightweight Mediawiki 1.46.3 container with Nginx 1.30.4 & PHP 8.4 based on Alpine Linux 3.24"
+LABEL Description="Lightweight Mediawiki 1.47.1 container with Nginx 1.30.4 & PHP 8.4 based on Alpine Linux 3.24"
 WORKDIR /var/www/html
 
 RUN apk add --no-cache \
@@ -138,6 +138,7 @@ RUN apk add --no-cache \
   libthai \
   lua5.1 \
   nginx \
+  python3 \
   vips-tools
 
 COPY --from=mediawiki-builder --chown=root:root /var/www/html /var/www/html
