@@ -2950,29 +2950,28 @@
         },
         {
             "name": "octfx/multipurge",
-            "version": "2.0.0",
+            "version": "3.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/octfx/mediawiki-extensions-MultiPurge.git",
-                "reference": "09f4457ba6302c950a5503541b97732a287ac8df"
+                "reference": "1d76e5fd4fe0020d021f450bdb345537892ac966"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/octfx/mediawiki-extensions-MultiPurge/zipball/09f4457ba6302c950a5503541b97732a287ac8df",
-                "reference": "09f4457ba6302c950a5503541b97732a287ac8df",
+                "url": "https://api.github.com/repos/octfx/mediawiki-extensions-MultiPurge/zipball/1d76e5fd4fe0020d021f450bdb345537892ac966",
+                "reference": "1d76e5fd4fe0020d021f450bdb345537892ac966",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": ">=1.0.1",
-                "ext-json": "*",
-                "php": ">=8.0"
+                "ext-json": "*"
             },
             "require-dev": {
-                "mediawiki/mediawiki-codesniffer": "37.0.0",
-                "mediawiki/mediawiki-phan-config": "0.11.0",
-                "mediawiki/minus-x": "1.1.1",
-                "php-parallel-lint/php-console-highlighter": "0.5.0",
-                "php-parallel-lint/php-parallel-lint": "1.3.1"
+                "mediawiki/mediawiki-codesniffer": "52.0.0",
+                "mediawiki/mediawiki-phan-config": "0.20.0",
+                "mediawiki/minus-x": "2.0.1",
+                "php-parallel-lint/php-console-highlighter": "1.0.0",
+                "php-parallel-lint/php-parallel-lint": "1.4.0"
             },
             "type": "mediawiki-extension",
             "extra": {
@@ -2993,9 +2992,9 @@
             "homepage": "https://www.mediawiki.org/wiki/Extension:MultiPurge",
             "support": {
                 "issues": "https://github.com/octfx/mediawiki-extensions-MultiPurge/issues",
-                "source": "https://github.com/octfx/mediawiki-extensions-MultiPurge/tree/v2.0.0"
+                "source": "https://github.com/octfx/mediawiki-extensions-MultiPurge/tree/v3.0.1"
             },
-            "time": "2025-08-25T21:07:08+00:00"
+            "time": "2026-12-09T09:50:15+00:00"
         },
         {
             "name": "octfx/template-styles-extender",

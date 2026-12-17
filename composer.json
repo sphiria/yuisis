@@ -31,7 +31,7 @@
         "mediawiki/webauthn": "1.47",
         "mediawiki/widgets": "1.47",
         "mediawiki/wikiseo": "1.47",
-        "octfx/multipurge": "2.0.0",
+        "octfx/multipurge": "3.0.1",
         "octfx/template-styles-extender": "v3.0.0",
         "sphiria/darkmode": "dev-cdb21f84b215743aefeacc7323402b0e0f858206",
         "sphiria/frauxsearch": "dev-16a2a8e7fc66c896850219458e232de6e69792de",
