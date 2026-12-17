@@ -1,7 +1,7 @@
 FROM alpine:3.24 AS php-builder
 
-ARG PHP_VERSION=8.4.28
-ARG PHP_SHA256=0c8ec360e5dd8154f270b2fd50cd44ecc824e6ee39c85f911312b80d4daecd72
+ARG PHP_VERSION=8.4.29
+ARG PHP_SHA256=f9b561a9990affaf48d0bec376a6b8c15c3324db0eac178b2a90a31bd285db47
 ARG PHP_BUILD_JOBS=2
 
 RUN apk add --no-cache \
@@ -17,7 +17,7 @@ COPY --from=php-builder /opt/php-runtime/ /
 COPY --from=php-builder /opt/php-runtime-deps /tmp/php-runtime-deps
 RUN xargs apk add --no-cache ca-certificates icu-data-full < /tmp/php-runtime-deps && \
     rm /tmp/php-runtime-deps && \
-    php84 -r 'exit(PHP_VERSION_ID >= 80428 && PHP_VERSION_ID < 80500 ? 0 : 1);'
+    php84 -r 'exit(PHP_VERSION_ID >= 80429 && PHP_VERSION_ID < 80500 ? 0 : 1);'
 
 FROM php-builder AS wikidiff2-builder
 
